@@ -1,0 +1,212 @@
+
+/* Al-Qalam Science Academy */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8ff;
+    color: #172554;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1646a0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #172554;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 480px;
+    padding: 100px 8%;
+    background: linear-gradient(120deg, #123c88, #2878d0);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #ffffff;
+    color: #1646a0;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #102b57;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Professional Class Cards */
+
+.classes-section {
+    background-color: #ffffff;
+}
+
+.section-description {
+    color: #64748b;
+    margin-bottom: 40px;
+}
+
+.class-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.class-card {
+    background-color: #f4f8ff;
+    padding: 35px 20px;
+    border-radius: 12px;
+    border: 1px solid #dbeafe;
+    transition: 0.3s;
+}
+
+.class-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 50, 120, 0.15);
+}
+
+.class-icon {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.class-card h3 {
+    color: #1646a0;
+    margin-bottom: 15px;
+}
+
+.class-card p {
+    color: #334155;
+    margin-bottom: 15px;
+}
+
+.class-card span {
+    color: #2878d0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Mobile Friendly Design */
+
+@media (max-width: 900px) {
+    .class-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .class-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+}
+
+/* Admission Form Design */
+
+.admission-section {
+    background-color: #f0f5ff;
+}
+
+.admission-form {
+    max-width: 600px;
+    margin: 35px auto 0;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 40, 100, 0.10);
+    text-align: left;
+}
+
+.admission-form label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+    color: #1646a0;
+}
+
+.admission-form input,
+.admission-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #1646a0;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #2878d0;
+}
